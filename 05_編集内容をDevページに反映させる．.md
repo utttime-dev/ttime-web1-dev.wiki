@@ -1,3 +1,4 @@
+## Local -> Ttime-Web-Devへの変更の反映
 ローカル環境でWeb記事の編集が完了したら内容をGitHubに上げていきます．
 まずは作業ブランチを切って
 
@@ -24,7 +25,7 @@ git commit -m "Add new article"
 gh pr create --base main
 ```
 
-
+## Ttime-Web-Dev上での内容の確認
 その内容を確認して問題なければマージして下さい．
 
 mainブランチに対して追加された変更がTtime-Devの方で公開されているページに対して生成されます．
@@ -33,6 +34,9 @@ mainブランチに対して追加された変更がTtime-Devの方で公開さ�
 
 
 この段階で内容について精査した後，本番サイトにPull Requestを出すと良いです．
+
+
+## Ttime-Web-DevからTtime-Webへの変更の反映
 
 本番サイトへのPRは以下のボタンをクリックすることで行えます．
 
