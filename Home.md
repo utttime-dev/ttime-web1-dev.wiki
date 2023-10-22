@@ -1,1 +1,7 @@
-Welcome to the ttime-web1-dev wiki!
+## はじめに
+TTime!のサイト構築を行うGitHub Repositoryです．
+Static Site Generateorの一種であるJekyllおよびGitHub Pagesという無料の静的サイト公開ツールを利用して管理されています．
+
+本Wikiではサイトの管理手順を順を追って説明していきます．
+基本的にはMacOSでの環境構築手法を記載していますがWindows版要望があれば @m12watanabe1aまでお願いします．
+また，記載に不備があれば同様に @m12watanabe1aまでお願いします．
