@@ -14,6 +14,12 @@ git clone https://github.com/utttime-dev/ttime-web1-dev.git
 ```zsh
 cd ttime-web1-dev
 ```
+
+その後，のちの操作を簡単にするため，GitHub CLIのデフォルトの変更の反映先をTtime-Web-Devにしておきます．
+```zsh
+gh repo set-default utttime-dev/ttime-web1-dev
+```
+
 CLIの基本操作などは以下のサイトなどを参照すると色々あります．
 
 [CLI(CUI)の基本コマンド一覧](https://zenn.dev/odentravel/books/e69a157daeecb3/viewer/0e31bc#cli(cui)%E3%81%AE%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7)
