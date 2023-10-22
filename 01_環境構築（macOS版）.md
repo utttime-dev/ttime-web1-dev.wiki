@@ -14,7 +14,7 @@
 https://brew.sh/
 
 
-無事インストール出来ば場合は
+無事インストール出来た場合は
 ```bash
 brew --version
 Homebrew 4.1.16
